@@ -2,13 +2,13 @@
 
  **Analyst:** Rasaq
  
- **Date:** June 2025
+ **Date:** June 2026
  
  **Incident Type:** Malware Infection / Network Forensics
  
  **Severity:** High
  
- **Status:** Investigated
+ **Status:** Investigated and Escalated to L2 Analyst 
  
  **Environment:** Windows Endpoint
 
@@ -163,7 +163,7 @@ The use of misleading file extensions is a common evasion technique used by thre
 
 ### Evidence
 
-![File Validation](images/file-validation.png)
+<img width="1919" height="920" alt="4" src="https://github.com/user-attachments/assets/3fa2d4b7-079b-4e27-b8a2-57c788113c13" />
 
 ---
 
@@ -310,6 +310,8 @@ resources.dll
 ```text
 e758e07113016aca55d9eda2b0ffeebe
 ```
+<img width="1922" height="920" alt="10" src="https://github.com/user-attachments/assets/421e43c3-eb37-4e28-b479-8b234304ef06" />
+<img width="1920" height="919" alt="8" src="https://github.com/user-attachments/assets/d0b2f9b2-7f75-4779-8a87-db3011d6513d" />
 
 ---
 
