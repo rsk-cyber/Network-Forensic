@@ -1,4 +1,4 @@
-# Network Forensics Investigation
+# Network Forensics
 
  **Analyst:** Rasaq
  
