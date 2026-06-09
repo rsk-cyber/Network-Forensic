@@ -4,7 +4,7 @@
  
  **Date:** June 2026
  
- **Incident Type:** Malware Infection / Network Forensics
+ **Incident Type:** Network Forensics / Malware Infection
  
  **Severity:** High
  
